@@ -1,0 +1,12 @@
+@charset "utf-8";
+button {
+	padding: 10px 20px;
+}
+.contact {
+	width: 200px;
+	text-align: center;
+	background: #377dc9;
+	color: #fff;
+	padding: 10px 10px 10px 30px;
+	background: url("arrow.png") left 10px center / contain no-repeat;
+}
